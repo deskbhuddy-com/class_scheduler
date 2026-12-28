@@ -1,6 +1,6 @@
 {
   "name": "Grade 12 Class Scheduler",
-  "short_name": "Student Portal",
+  "short_name": "Class Scheduler",
   "description": "Grade 12 Class Scheduler, Study Planner with Pomodoro Focus Timer, Teacher Assignments, and School Bulletin with offline timetable access.",
   "start_url": "./index.html",
   "scope": "./",
