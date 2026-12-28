@@ -6,7 +6,7 @@
  * Note: Requires hosting over HTTPS (or localhost for testing).
  * ============================================================================ */
 
-const CACHE_NAME = "Class Scheduler";
+const CACHE_NAME = "ClassScheduler";
 const APP_SHELL_URLS = [
   "./",
   "./index.html",
